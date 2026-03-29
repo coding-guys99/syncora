@@ -1,0 +1,18 @@
+.concept__grid {
+  align-items: stretch;
+}
+
+.concept-card {
+  padding: 28px;
+  border-radius: var(--radius-lg);
+}
+
+.concept-card img {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 20px;
+}
+
+.concept-card p {
+  margin-top: 12px;
+}

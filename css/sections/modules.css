@@ -1,0 +1,15 @@
+.module-card {
+  padding: 26px 22px;
+  border-radius: var(--radius-lg);
+  min-height: 220px;
+}
+
+.module-card img {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 18px;
+}
+
+.module-card p {
+  margin-top: 10px;
+}

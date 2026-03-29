@@ -1,0 +1,14 @@
+.spec-panel {
+  padding: 28px;
+  border-radius: var(--radius-xl);
+}
+
+.spec-panel h3 {
+  margin-bottom: 20px;
+}
+
+.specs__note {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--color-text-soft);
+}

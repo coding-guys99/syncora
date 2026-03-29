@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syncora | 數字人對嘴系統</title>
+    <meta
+      name="description"
+      content="Syncora 數字人對嘴系統：固定形象、聲音驅動對嘴、可用於內容產出與系統整合。"
+    />
+    <meta property="og:title" content="Syncora | Digital Human Lip Sync System" />
+    <meta
+      property="og:description"
+      content="一段影片，讓你持續產出新的數字人口播內容。"
+    />
+    <meta property="og:image" content="./assets/images/brand/og-cover.jpg" />
+    <link rel="icon" href="./favicon.ico" />
+
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/typography.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/utilities.css" />
+    <link rel="stylesheet" href="./css/animations.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/sections/navbar.css" />
+    <link rel="stylesheet" href="./css/sections/hero.css" />
+    <link rel="stylesheet" href="./css/sections/demo.css" />
+    <link rel="stylesheet" href="./css/sections/concept.css" />
+    <link rel="stylesheet" href="./css/sections/modules.css" />
+    <link rel="stylesheet" href="./css/sections/solutions.css" />
+    <link rel="stylesheet" href="./css/sections/workflow.css" />
+    <link rel="stylesheet" href="./css/sections/specs.css" />
+    <link rel="stylesheet" href="./css/sections/cta.css" />
+    <link rel="stylesheet" href="./css/sections/footer.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <div class="site-bg" aria-hidden="true">
+      <div class="site-bg__grid"></div>
+      <div class="site-bg__orb site-bg__orb--cyan"></div>
+      <div class="site-bg__orb site-bg__orb--purple"></div>
+    </div>
+
+    <header class="navbar" data-navbar>
+      <div class="container navbar__inner">
+        <a class="navbar__brand" href="#hero" aria-label="Syncora 回到首頁">
+          <img src="./assets/images/brand/syncora-logo.svg" alt="Syncora" />
+        </a>
+
+        <button
+          class="navbar__toggle"
+          type="button"
+          aria-label="切換選單"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="navbar__nav" data-nav-menu>
+          <a class="navbar__link" href="#demo">Demo</a>
+          <a class="navbar__link" href="#modules">Modules</a>
+          <a class="navbar__link" href="#solutions">Solutions</a>
+          <a class="navbar__link" href="#specs">Specs</a>
+          <a class="navbar__link" href="#contact">Contact</a>
+        </nav>
+
+        <a class="btn btn-primary navbar__cta" href="#contact">Book Demo</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="hero">
+        <div class="container hero__inner grid-2 align-center">
+          <div class="hero__content reveal" data-reveal>
+            <p class="eyebrow">Digital Human Lip Sync System</p>
+            <h1 class="hero__title">一段影片，讓你持續產出新的數字人口播內容</h1>
+            <p class="hero__subtitle">
+              固定形象、聲音驅動對嘴、可用於內容產出與系統整合。
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn-primary btn-shine" href="#demo">觀看 Demo</a>
+              <a class="btn btn-secondary" href="#contact">聯絡諮詢</a>
+            </div>
+
+            <ul class="hero__bullets">
+              <li>固定形象模板建立</li>
+              <li>聲音驅動對嘴輸出</li>
+              <li>B2B 與個人 IP 皆可應用</li>
+            </ul>
+          </div>
+
+          <div class="hero__visual reveal reveal-delay-1" data-reveal>
+            <div class="hero__frame glass-card">
+              <div class="hero__media">
+                <video
+                  class="hero__video"
+                  src="./assets/videos/hero/hero-demo.mp4"
+                  poster="./assets/videos/poster/hero-demo-poster.webp"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                ></video>
+                <img
+                  class="hero__overlay"
+                  src="./assets/images/hero/hero-ui-overlay.webp"
+                  alt=""
+                />
+                <div class="hero__tracking-box" data-tracking-box></div>
+                <div class="hero__waveform waveform" aria-hidden="true" data-waveform>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span>
+                </div>
+
+                <div class="hud-label hero__hud hero__hud--top-left">Voice Input</div>
+                <div class="hud-label hero__hud hero__hud--top-right">Lip Sync Active</div>
+                <div class="hud-label hero__hud hero__hud--bottom-left">Fixed Avatar</div>
+                <div class="hud-label hero__hud hero__hud--bottom-right">Output Ready</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo section-shell" id="demo">
+        <div class="container">
+          <div class="section-heading text-center reveal" data-reveal>
+            <p class="eyebrow">Demo</p>
+            <h2>See How It Works</h2>
+            <p>
+              以真人素材建立固定形象數字人，透過音訊驅動完成對嘴輸出。
+            </p>
+          </div>
+
+          <div class="demo__tabs reveal reveal-delay-1" data-reveal>
+            <button class="chip is-active" type="button" data-demo-tab="default">Standard Demo</button>
+            <button class="chip" type="button" data-demo-tab="b2b">B2B Flow</button>
+            <button class="chip" type="button" data-demo-tab="creator">Creator Flow</button>
+          </div>
+
+          <div class="demo__grid grid-3">
+            <article class="demo-card glass-card reveal" data-reveal>
+              <div class="demo-card__head">
+                <span class="demo-card__label">Source Video</span>
+                <span class="status"><i></i> Ready</span>
+              </div>
+              <div class="video-frame">
+                <video
+                  data-demo-video="source"
+                  src="./assets/videos/demo/source-video.mp4"
+                  poster="./assets/videos/poster/source-video-poster.webp"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                  controls
+                ></video>
+              </div>
+            </article>
+
+            <article class="demo-card glass-card reveal reveal-delay-1" data-reveal>
+              <div class="demo-card__head">
+                <span class="demo-card__label">Voice Input</span>
+                <span class="status"><i></i> Active</span>
+              </div>
+              <div class="video-frame video-frame--voice">
+                <video
+                  data-demo-video="voice"
+                  src="./assets/videos/demo/voice-input.mp4"
+                  poster="./assets/videos/poster/voice-input-poster.webp"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                  controls
+                ></video>
+                <div class="video-frame__waveform waveform waveform--compact" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="demo-card glass-card reveal reveal-delay-2" data-reveal>
+              <div class="demo-card__head">
+                <span class="demo-card__label">Final Output</span>
+                <span class="status"><i></i> Output Ready</span>
+              </div>
+              <div class="video-frame">
+                <video
+                  data-demo-video="output"
+                  src="./assets/videos/demo/final-output.mp4"
+                  poster="./assets/videos/poster/final-output-poster.webp"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                  controls
+                ></video>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="concept section-shell" id="concept">
+        <div class="container">
+          <div class="section-heading text-center reveal" data-reveal>
+            <p class="eyebrow">Core Concept</p>
+            <h2>不是生成新的角色，而是把你的真人影片變成可重複使用的數字人模板</h2>
+          </div>
+
+          <div class="concept__grid grid-3">
+            <article class="concept-card glass-card reveal" data-reveal>
+              <img src="./assets/images/icons/icon-avatar.svg" alt="" />
+              <h3>真人素材建立</h3>
+              <p>以真實拍攝素材建立固定形象模板，保留你的辨識度與使用一致性。</p>
+            </article>
+            <article class="concept-card glass-card reveal reveal-delay-1" data-reveal>
+              <img src="./assets/images/icons/icon-lipsync.svg" alt="" />
+              <h3>聲音驅動對嘴</h3>
+              <p>以音訊作為驅動核心，讓固定形象數字人完成口播內容輸出。</p>
+            </article>
+            <article class="concept-card glass-card reveal reveal-delay-2" data-reveal>
+              <img src="./assets/images/icons/icon-output.svg" alt="" />
+              <h3>內容輸出應用</h3>
+              <p>可用於社群內容、教育訓練、內部說明、系統應用與對外展示。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="modules section-shell" id="modules">
+        <div class="container">
+          <div class="section-heading text-center reveal" data-reveal>
+            <p class="eyebrow">Modules</p>
+            <h2>Service Modules</h2>
+            <p>將數字人能力拆分為核心模組，對應不同使用需求。</p>
+          </div>
+
+          <div class="modules__grid grid-4">
+            <article class="module-card glass-card reveal" data-reveal>
+              <img src="./assets/images/icons/icon-avatar.svg" alt="" />
+              <h3>Avatar Template</h3>
+              <p>固定形象數字人建立</p>
+            </article>
+            <article class="module-card glass-card reveal reveal-delay-1" data-reveal>
+              <img src="./assets/images/icons/icon-lipsync.svg" alt="" />
+              <h3>Voice-driven Lip Sync</h3>
+              <p>聲音驅動對嘴系統</p>
+            </article>
+            <article class="module-card glass-card reveal reveal-delay-2" data-reveal>
+              <img src="./assets/images/icons/icon-integration.svg" alt="" />
+              <h3>System Integration</h3>
+              <p>系統整合與交付</p>
+            </article>
+            <article class="module-card glass-card reveal reveal-delay-3" data-reveal>
+              <img src="./assets/images/icons/icon-output.svg" alt="" />
+              <h3>Content Output</h3>
+              <p>內容生成與應用</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="solutions section-shell" id="solutions">
+        <div class="container">
+          <div class="section-heading text-center reveal" data-reveal>
+            <p class="eyebrow">Solutions</p>
+            <h2>Two Ways to Work With Us</h2>
+          </div>
+
+          <div class="solutions__grid grid-2">
+            <article class="solution-card glass-card reveal" data-reveal>
+              <div class="solution-card__media">
+                <img src="./assets/images/illustrations/solution-studio.webp" alt="Studio / System Clients" />
+              </div>
+              <div class="solution-card__body">
+                <div class="solution-card__icon-wrap">
+                  <img src="./assets/images/icons/icon-studio.svg" alt="" />
+                </div>
+                <h3>For Studio / System Clients</h3>
+                <ul>
+                  <li>模板建立</li>
+                  <li>系統整合</li>
+                  <li>技術交付</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="solution-card glass-card reveal reveal-delay-1" data-reveal>
+              <div class="solution-card__media">
+                <img src="./assets/images/illustrations/solution-personal.webp" alt="Personal Brand / Content Clients" />
+              </div>
+              <div class="solution-card__body">
+                <div class="solution-card__icon-wrap">
+                  <img src="./assets/images/icons/icon-personal.svg" alt="" />
+                </div>
+                <h3>For Personal Brand / Content Clients</h3>
+                <ul>
+                  <li>模板建立</li>
+                  <li>影片輸出</li>
+                  <li>個人 IP 應用</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow section-shell" id="workflow">
+        <div class="container">
+          <div class="section-heading text-center reveal" data-reveal>
+            <p class="eyebrow">Workflow</p>
+            <h2>3 Steps Workflow</h2>
+          </div>
+
+          <div class="workflow__steps">
+            <article class="workflow-step glass-card reveal" data-reveal>
+              <span class="workflow-step__number">01</span>
+              <img src="./assets/images/icons/icon-step-01.svg" alt="" />
+              <h3>拍攝約 1 分鐘素材</h3>
+              <p>以清晰、穩定的人像素材建立可用的固定形象基底。</p>
+            </article>
+            <div class="workflow__line" aria-hidden="true"></div>
+            <article class="workflow-step glass-card reveal reveal-delay-1" data-reveal>
+              <span class="workflow-step__number">02</span>
+              <img src="./assets/images/icons/icon-step-02.svg" alt="" />
+              <h3>建立數字人模板</h3>
+              <p>完成固定形象模板與對嘴輸出設定，確認使用方向。</p>
+            </article>
+            <div class="workflow__line" aria-hidden="true"></div>
+            <article class="workflow-step glass-card reveal reveal-delay-2" data-reveal>
+              <span class="workflow-step__number">03</span>
+              <img src="./assets/images/icons/icon-step-03.svg" alt="" />
+              <h3>輸出對嘴影片</h3>
+              <p>依使用情境輸出內容，可供內容發布或導入既有系統。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="specs section-shell" id="specs">
+        <div class="container">
+          <div class="section-heading text-center reveal" data-reveal>
+            <p class="eyebrow">Specs</p>
+            <h2>System Specs</h2>
+          </div>
+
+          <div class="specs__grid grid-2">
+            <article class="spec-panel glass-card reveal" data-reveal>
+              <h3>Supported</h3>
+              <ul class="spec-list">
+                <li><img src="./assets/images/icons/icon-check.svg" alt="" />固定形象</li>
+                <li><img src="./assets/images/icons/icon-check.svg" alt="" />聲音驅動對嘴</li>
+                <li><img src="./assets/images/icons/icon-check.svg" alt="" />可重複使用</li>
+                <li><img src="./assets/images/icons/icon-check.svg" alt="" />系統整合</li>
+                <li><img src="./assets/images/icons/icon-check.svg" alt="" />內容輸出</li>
+              </ul>
+            </article>
+
+            <article class="spec-panel glass-card reveal reveal-delay-1" data-reveal>
+              <h3>Not Included</h3>
+              <ul class="spec-list spec-list--muted">
+                <li><img src="./assets/images/icons/icon-cross.svg" alt="" />不支援換臉</li>
+                <li><img src="./assets/images/icons/icon-cross.svg" alt="" />不支援換衣服</li>
+                <li><img src="./assets/images/icons/icon-cross.svg" alt="" />無眨眼</li>
+                <li><img src="./assets/images/icons/icon-cross.svg" alt="" />無肢體動作</li>
+                <li><img src="./assets/images/icons/icon-cross.svg" alt="" />長影片為 loop</li>
+              </ul>
+            </article>
+          </div>
+
+          <p class="specs__note reveal reveal-delay-2" data-reveal>最終效果依素材品質而定。</p>
+        </div>
+      </section>
+
+      <section class="cta section-shell" id="contact">
+        <div class="container">
+          <div class="cta__box glass-card reveal" data-reveal>
+            <div class="section-heading text-center">
+              <p class="eyebrow">Contact</p>
+              <h2>Ready to Build Your Digital Human?</h2>
+              <p>先評估素材，再提供最適合的方案。</p>
+            </div>
+
+            <div class="cta__actions">
+              <a class="btn btn-primary btn-shine" href="mailto:hello@syncora.ai">Book Demo</a>
+              <a class="btn btn-secondary" href="mailto:hello@syncora.ai">Contact Now</a>
+            </div>
+
+            <div class="cta__contacts">
+              <a class="contact-link" href="#" aria-label="LINE">
+                <span>LINE</span>
+              </a>
+              <a class="contact-link" href="#" aria-label="WhatsApp">
+                <img src="./assets/images/icons/icon-whatsapp.svg" alt="" />
+                <span>WhatsApp</span>
+              </a>
+              <a class="contact-link" href="mailto:hello@syncora.ai" aria-label="Email">
+                <img src="./assets/images/icons/icon-email.svg" alt="" />
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-shell section-shell--sm">
+      <div class="container footer__inner">
+        <div>
+          <img class="footer__logo" src="./assets/images/brand/syncora-mark.svg" alt="Syncora" />
+        </div>
+        <p>© 2026 Syncora. Digital Human Lip Sync System.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

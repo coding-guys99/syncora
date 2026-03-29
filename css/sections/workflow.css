@@ -1,0 +1,38 @@
+.workflow__steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 60px minmax(0, 1fr) 60px minmax(0, 1fr);
+  align-items: center;
+  gap: 0;
+}
+
+.workflow-step {
+  padding: 28px;
+  border-radius: var(--radius-xl);
+  min-height: 280px;
+}
+
+.workflow-step__number {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 800;
+  color: rgba(255,255,255,0.14);
+}
+
+.workflow-step img {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 18px;
+}
+
+.workflow-step p {
+  margin-top: 12px;
+}
+
+.workflow__line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+  box-shadow: 0 0 16px rgba(0,209,255,0.4);
+}
